@@ -58,7 +58,7 @@ export default function Checkout() {
           {loading ? "جاري..." : "ادفع الآن - 249 ر.س 💳"}
         </button>
         <div style={{ marginTop: "16px", display: "flex", gap: "8px", justifyContent: "center" }}>
-          {["【entity-VISA¦canonical_name=VISA】", "STC Pay", "Apple Pay", "MADA"].map((m) => (
+          {["VISA", "Mastercard", "Mada", "Apple Pay", "STC Pay"].map((m) => (
             <span key={m} style={{ border: "1px solid #333", padding: "6px 10px", borderRadius: "8px", color: "#999", fontSize: "13px" }}>{m}</span>
           ))}
         </div>
