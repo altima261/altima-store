@@ -1,4 +1,18 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-body{background:#08080A;color:white}
+@tailwind base; @tailwind components; @tailwind utilities;
+html{background:#050507;scroll-behavior:smooth}
+body{color:rgb(255 255 255/.85);font-family:var(--f-plex),sans-serif;line-height:1.8}
+h1,h2,h3{font-family:var(--f-cairo),sans-serif;font-weight:700;color:#D4AF37;line-height:1.35}
+.rule{height:1px;background:linear-gradient(90deg,transparent,#D4AF37,transparent)}
+.sweep{background:linear-gradient(100deg,#D4AF37 40%,#FFD700 50%,#D4AF37 60%) 200% 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sweep 2.4s .4s ease-out 1 forwards}
+@keyframes sweep{to{background-position:-50% 0}}
+.btn{display:block;text-align:center;background:#D4AF37;color:#050507;font-family:var(--f-cairo);font-weight:700;padding:.95rem 1.5rem;border-radius:2px;box-shadow:0 0 28px rgb(255 215 0/.22);transition:background .2s}
+.btn:hover{background:#FFD700}
+.float{animation:fl 7s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-10px) rotate(var(--r))}}
+.dust{position:absolute;width:3px;height:3px;border-radius:9px;background:#FFD700;opacity:.5;animation:up 12s linear infinite}
+@keyframes up{to{transform:translateY(-70vh);opacity:0}}
+details summary{cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details[open] .plus{transform:rotate(45deg)}
+:focus-visible{outline:2px solid #FFD700;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.sweep{color:#D4AF37;background:none}}
